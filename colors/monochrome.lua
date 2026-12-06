@@ -12,8 +12,8 @@ vim.g.colors_name = "monochrome"
 -- Hierarchy is expressed entirely through shade (6 gray values) and
 -- typography (bold / italic / underline). Inverted search for maximum pop.
 local c = {
-    bg       = "#f5f5f5",
-    mantle   = "#f2f2f2",
+    bg       = "#fafafa",
+    mantle   = "#f6f6f6",
     crust    = "#e6e6e6",
     surface0 = "#eeeeee", -- CursorLine — clearly distinct from bg
     surface1 = "#c0c0c0", -- LineNr, inactive chrome
@@ -31,7 +31,7 @@ local c = {
     smoke    = "#787878", -- mid-light → special, label, dim
     ash      = "#b0b0b0", -- light     → comment, conceal
 
-    comet_bg = "#f4f4f4",
+    comet_bg = "#f9f9f9",
 
     muted_slate_blue = "#4B6B94",
     muted_slate_blue_light = "#5B7B9A",
