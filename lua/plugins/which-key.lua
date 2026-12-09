@@ -8,6 +8,9 @@ return {
       { "<auto>", mode = "nxso" },
       { "<leader>", mode = { "n", "v" } },
     },
+    spec = {
+      { "<leader>t", group = "Telescope" },
+    },
   },
   keys = {
     {
